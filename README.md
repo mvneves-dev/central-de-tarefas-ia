@@ -1,5 +1,7 @@
 # Central de Tarefas
 
+> **Aplicação online:** [https://mvneves-dev.github.io/central-de-tarefas-ia/](https://mvneves-dev.github.io/central-de-tarefas-ia/)
+
 Organize demandas, responsáveis e prazos em um painel local com visões de lista, quadro e indicadores — sem depender de um backend para manter os registros.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
